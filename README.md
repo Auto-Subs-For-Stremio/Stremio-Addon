@@ -77,6 +77,7 @@ More tools will land under [`subtitles-tools/`](subtitles-tools/) over time. MIT
 |---|---|
 | Website | https://auto-subs.com/ (available in 30+ languages, e.g. [עברית](https://auto-subs.com/he/), [العربية](https://auto-subs.com/ar/), [Español](https://auto-subs.com/es/)) |
 | Install guide | https://auto-subs.com/install.html |
+| Setup guide on Medium | [Stremio Subtitles Addon: Auto-Subs Setup and AI Translation Guide](https://medium.com/@support_75810/stremio-subtitles-addon-auto-subs-setup-and-ai-translation-guide-00ced68e3e24) |
 | Dashboard, API key, billing | https://dash.auto-subs.com/ |
 | Discord community | https://discord.gg/ncmNYGjwKj |
 | Support | support@auto-subs.com — real support from a real person |
