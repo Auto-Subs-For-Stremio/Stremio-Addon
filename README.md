@@ -7,7 +7,7 @@
 <p align="center"><strong>Watch anything on Stremio, Kodi or Nuvio with subtitles in your language — even when none exist.</strong></p>
 
 <p align="center">
-  <a href="https://auto-subs.com/">Website</a> ·
+  <a href="https://auto-subs.com/">Stremio subtitles addon</a> ·
   <a href="https://auto-subs.com/install.html">Install guide</a> ·
   <a href="https://dash.auto-subs.com/">Your dashboard</a> ·
   <a href="https://discord.gg/ncmNYGjwKj">Discord community</a> ·
@@ -57,7 +57,7 @@ Behind the scenes: several subtitle providers are searched for the best English 
 
 ## Plans and pricing
 
-Every plan includes every language, and a title that was already translated for another viewer is served to you instantly. Current plans and prices are always on [auto-subs.com](https://auto-subs.com/#pricing); you can start, change or cancel from [dash.auto-subs.com](https://dash.auto-subs.com/).
+Every plan includes every language, and a title that was already translated for another viewer is served to you instantly. Current plans and prices are always on the [Stremio subtitles addon](https://auto-subs.com/#pricing) website; you can start, change or cancel from [dash.auto-subs.com](https://dash.auto-subs.com/).
 
 ---
 
@@ -75,7 +75,7 @@ More tools will land under [`subtitles-tools/`](subtitles-tools/) over time. MIT
 
 | | |
 |---|---|
-| Website | https://auto-subs.com/ (available in 30+ languages, e.g. [עברית](https://auto-subs.com/he/), [العربية](https://auto-subs.com/ar/), [Español](https://auto-subs.com/es/)) |
+| Website | [Stremio subtitles addon](https://auto-subs.com/) (available in 30+ languages, e.g. [עברית](https://auto-subs.com/he/), [العربية](https://auto-subs.com/ar/), [Español](https://auto-subs.com/es/)) |
 | Install guide | https://auto-subs.com/install.html |
 | Setup guide on Medium | [Stremio Subtitles Addon: Auto-Subs Setup and AI Translation Guide](https://medium.com/@support_75810/stremio-subtitles-addon-auto-subs-setup-and-ai-translation-guide-00ced68e3e24) |
 | Dashboard, API key, billing | https://dash.auto-subs.com/ |

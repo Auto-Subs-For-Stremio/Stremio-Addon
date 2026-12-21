@@ -2,7 +2,7 @@
 
 Fix, retime, convert and check subtitle files — entirely in your browser. Nothing is uploaded; every tool runs on your own machine.
 
-Part of [Auto-Subs](https://auto-subs.com/)' contribution back to the subtitle and translation community: the everyday fixes we built for ourselves, free for everyone.
+Part of the contribution of Auto-Subs, the [Stremio subtitles addon](https://auto-subs.com/), back to the subtitle and translation community: the everyday fixes we built for ourselves, free for everyone.
 
 **Open it: https://auto-subs-for-stremio.github.io/Stremio-Addon/subtitles-tools/subtitle-toolbox/**
 
@@ -56,4 +56,4 @@ Any static file server works; the page loads `app.js` as an ES module, so it has
 
 Bug reports and pull requests are welcome in this repository's issues. Useful contributions: more code pages and common-word lists for encoding detection, additional subtitle formats, and real-world files that the tools get wrong.
 
-MIT licensed, by [Auto-Subs](https://auto-subs.com/).
+MIT licensed, by Auto-Subs, the [Stremio subtitles addon](https://auto-subs.com/).
