@@ -4,7 +4,7 @@
 
 <h1 align="center">Auto-Subs</h1>
 
-<p align="center"><strong>Watch anything on Stremio with subtitles in your language — even when none exist.</strong></p>
+<p align="center"><strong>Watch anything on Stremio, Kodi or Nuvio with subtitles in your language — even when none exist.</strong></p>
 
 <p align="center">
   <a href="https://auto-subs.com/">Website</a> ·
@@ -22,11 +22,11 @@
 
 ## Press play. That's the whole workflow.
 
-Auto-Subs is a Stremio addon. You press play, it finds the original English subtitle for that movie or episode, translates it into the language you actually understand, and hands it back to Stremio in about a minute. Every cue keeps its original timing. Nothing to edit, nothing to upload, nothing to install on your TV.
+Auto-Subs is an AI subtitle translation addon for Stremio, Kodi and Nuvio. You press play, it finds the original subtitle for that movie or episode, translates it into the language you actually understand, and hands it back to your player in about a minute. Every cue keeps its original timing. Nothing to edit, nothing to upload.
 
 Once a title has been translated for one viewer, every viewer after that gets it instantly.
 
-> **Try it in 30 seconds:** install the addon, play *Breaking Bad* S01E01, open Stremio's subtitles menu and pick Auto-Subs. That episode is already translated into every supported language, so your subtitles appear immediately.
+> **Try it:** install the addon, play a movie or an episode, open your player's subtitles menu and pick Auto-Subs. The first play of a title takes about a minute; every play after that loads instantly.
 
 ---
 
@@ -38,7 +38,7 @@ Once a title has been translated for one viewer, every viewer after that gets it
 | **🚫 No ads inside your subtitles** | Every title is translated fresh from the original English file, so upload-site spam and translator promos never reach your screen. |
 | **👩‍🦰 Gender-correct dialogue** | Auto-Subs is built around the hardest problem in subtitle translation: who is speaking to whom. It attributes every line and translates *she said to him* correctly in languages where grammar demands it. |
 | **⏱ Original timing, untouched** | Only the words change. Every cue's timestamps pass through exactly as they were. |
-| **📺 Every device you own** | Runs entirely on our servers, so your TV, phone or computer only needs Stremio. LG/webOS TVs, Android and Android TV, Windows, Linux — anywhere your Stremio account is signed in. |
+| **📺 Every device you own** | Runs entirely on our servers, so your TV, phone or computer only needs Stremio, Kodi or Nuvio. Windows, macOS, Linux, Android phones, Android TV, Fire TV, LG and Samsung TVs. |
 | **🔁 Dual-subtitle mode** | Show the original line and the translation together, every cue in sync. Built for language learners. |
 | **🔊 Sound descriptions, your choice** | Keep *[door creaks]* and *[tense music]* when you want them, or let Auto-Subs strip them for a cleaner read. |
 | **🛡 Quality-gated AI** | Dozens of translation models compete for every batch. A model that mangles grammar or blends scripts is removed from rotation, no matter how fast or cheap it is. |
@@ -47,11 +47,11 @@ Once a title has been translated for one viewer, every viewer after that gets it
 
 ## How it works
 
-1. **Install once.** One link into Stremio from the [install guide](https://auto-subs.com/install.html). It works everywhere your Stremio account is signed in.
+1. **Install once.** The [install guide](https://auto-subs.com/install.html) has a tab for each player: one link into Stremio (it works everywhere your Stremio account is signed in), our own subtitle add-on for Kodi 20 and 21 (installed from our repository and linked to your account with a short code), or your personal addon link in Nuvio.
 2. **Pick your language.** Set the language you actually understand in the addon's settings. Change it whenever you want.
-3. **Play.** Auto-Subs finds the original subtitle, translates it in the background, and it's ready in about a minute. Open Stremio's subtitles menu and choose Auto-Subs.
+3. **Play.** Auto-Subs finds the original subtitle, translates it in the background, and it's ready in about a minute. Open your player's subtitles menu and choose Auto-Subs.
 
-Behind the scenes: two paid subtitle providers plus two community sources are searched for the best English file for your exact release. If no English subtitle exists yet (a brand-new episode, a Chinese or Turkish production), Auto-Subs translates from the best file in any other language it can find, and keeps checking for seven days so your next play is served from cache without you lifting a finger.
+Behind the scenes: several subtitle providers are searched for the best English file for your exact release. If no English subtitle exists yet (a brand-new episode, a Chinese or Turkish production), Auto-Subs translates from the best file in any other language it can find, and keeps checking for seven days so your next play is served from cache without you lifting a finger.
 
 ---
 
@@ -85,4 +85,4 @@ More tools will land under [`subtitles-tools/`](subtitles-tools/) over time. MIT
 
 ---
 
-<p align="center"><sub>Viewers in 19 countries · Made for how people actually watch.</sub></p>
+<p align="center"><sub>Viewers in 107 countries · Made for how people actually watch.</sub></p>
